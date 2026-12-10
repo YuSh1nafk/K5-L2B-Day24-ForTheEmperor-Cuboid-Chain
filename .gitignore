@@ -46,3 +46,7 @@ __pycache__/
 !/docs/assets/cvat-demo/top-xoay.png
 !/docs/assets/cvat-demo/side-ha.png
 !/docs/assets/cvat-demo/front-noi.png
+
+.claude
+.idea
+/Data-VF/
