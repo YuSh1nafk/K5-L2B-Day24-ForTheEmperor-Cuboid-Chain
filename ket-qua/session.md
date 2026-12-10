@@ -24,9 +24,9 @@
 
 | Phần việc | Frame | T | K1 | K2 | Task ID CVAT |
 | --- | --- | --- | --- | --- | --- |
-| L1 | s01f08 s01f53 s02f37 s03f01 s03f58 s04f29 | YuSh1n | Mambo | Entity-Solo | |
-| L2 | s01f00 s01f55 s02f15 s04f05 s04f59 s05f33 | Mambo | Entity-Solo | YuSh1n | |
-| L3 | s01f13 s01f44 s03f32 s04f06 s04f42 s05f22 | Entity-Solo | YuSh1n | Mambo | |
+| L1 | s01f08 s01f53 s02f37 s03f01 s03f58 s04f29 | YuSh1n | Mambo | Entity-Solo | 82 |
+| L2 | s01f00 s01f55 s02f15 s04f05 s04f59 s05f33 | Mambo | Entity-Solo | YuSh1n | 83 |
+| L3 | s01f13 s01f44 s03f32 s04f06 s04f42 s05f22 | Entity-Solo | YuSh1n | Mambo | 81 |
 
 ## Lịch chuyền vòng 2 (`schedule_r2.csv`)
 
