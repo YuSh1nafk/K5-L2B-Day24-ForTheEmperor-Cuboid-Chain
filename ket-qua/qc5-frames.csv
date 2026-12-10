@@ -1,0 +1,7 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f58,F-01,xac_minh,Car,40.9,E5,chinh,R-FTE-02,"57 điểm, cụm 5,4 × 1,8 m, nóc 2,0 m trên mặt đường; camera thấy xe đỗ",YuSh1n,Entity-Solo,Ngoài 30 m nên là lỗi chính; giao YuSh1n (tác giả L1) thêm hộp sau nghiệm thu
+L1,s04f29,,khong_phat_hien,,,,,,"Quét Top 50 m và camera; cụm 3,3 × 1,2 m ở 25 m là gốc cây và cột điện, không phải vật",Mambo,,
+L2,s04f05,F-02,xac_minh,Car,45.8,E5,chinh,R-FTE-02,"60 điểm, cụm 3,3 × 1,8 m (chỉ thấy nửa sau), nóc 2,2 m; camera thấy đuôi xe",YuSh1n,Entity-Solo,Ngoài 30 m nên là lỗi chính; giao Mambo (tác giả L2) thêm hộp sau nghiệm thu
+L2,s04f59,,khong_phat_hien,,,,,,"Quét Top 50 m và camera; cụm dài ở 46 m là tường rào, không phải vật",Mambo,,
+L3,s04f06,F-03,xac_minh,Car,40.0,E5,chinh,R-FTE-02,"51 điểm, cụm 3,8 × 1,8 m, nóc 2,2 m; camera thấy xe đỗ sát lề",YuSh1n,Mambo,Ngoài 30 m nên là lỗi chính; giao Entity-Solo (tác giả L3) thêm hộp sau nghiệm thu
+L3,s04f42,,khong_phat_hien,,,,,,"Quét Top 50 m và camera; cụm 3,6 × 1,4 m ở 23 m nằm trên bồn cây cao 0,5 m, camera thấy bụi cây",Mambo,,
