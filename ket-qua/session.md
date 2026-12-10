@@ -45,4 +45,11 @@ python scripts/session.py local/frames.txt YuSh1n Mambo Entity-Solo --round 2 --
 
 ## Cấu hình pre-label
 
-- `best_config.json` dùng chung: _ghi tên cấu hình hoặc "mặc định"_
+- `best_config.json` dùng chung: cấu hình Day 14 của mã 03350 (`score_thr=0.4`, `min_points=0`, `voxel_size=0.16`, `range_m=50`), áp cho cả 3 phần việc.
+- Pre-label do YuSh1n chạy, lưu ở `ket-qua/prelabel/`: `pp_L<n>.json` (raw PointPillars) và `pre_L<n>.csv` (để nạp CVAT).
+
+| Phần việc | Số hộp pre-label | Hộp có cảnh báo kích thước |
+| --- | ---: | ---: |
+| L1 | 100 | 2 (s01f53) |
+| L2 | 117 | 1 (s01f00) |
+| L3 | 108 | 1 (s05f22) |
